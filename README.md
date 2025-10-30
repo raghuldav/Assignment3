@@ -85,7 +85,7 @@ Output:
 images/entropy_comparison.png
 
 ## Folder Structure
-
+```text
 text_stats/
 │
 ├── analyze.py
@@ -123,4 +123,5 @@ text_stats/
 ├── shannon_analysis_report.json
 ├── model_comparison.csv
 ├── style_examples.json
+
 │

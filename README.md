@@ -17,7 +17,7 @@ All the parts have been deployed and tested successfully.
 ### Create a virtual environment
 python3 -m venv .venv
 source .venv/bin/activate     # on Linux/Mac
-# or
+ or
 .venv\Scripts\activate        # on Windows
 
 ## Install dependencies
@@ -125,3 +125,4 @@ text_stats/
 ├── style_examples.json
 
 │
+

@@ -25,8 +25,11 @@ pip install -r requirements.txt
 
 ## How to Run
 Analyze and build frequency tables
+
 python shannon_gen.py analyze --author austen --file austen_pride_prejudice.txt
+
 python shannon_gen.py analyze --author twain --file twain_tom_sawyer.txt
+
 python shannon_gen.py analyze --author doyle --file doyle_sherlock_holmes.txt
 
 ## Generate text samples
@@ -125,4 +128,5 @@ text_stats/
 ├── style_examples.json
 
 │
+
 

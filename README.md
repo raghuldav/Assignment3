@@ -1,4 +1,4 @@
-# Shannon Text Generator – Natural Language Imitation (Fall 2025)
+# Shannon Text Generator – Natural Language Imitation 
 
 The task is to have a Shannon-type text generator that compares and imitates writing styles of
 Jane Austen, Mark Twain, and Arthur Conan Doyle based on character- and word-level statistics.
@@ -128,5 +128,6 @@ text_stats/
 ├── style_examples.json
 
 │
+
 
 
